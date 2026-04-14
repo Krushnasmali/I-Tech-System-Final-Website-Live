@@ -1,0 +1,30 @@
+# ======================================
+# Backend Root Security Configuration
+# ======================================
+
+# Prevent directory listing
+Options -Indexes
+
+# Deny access to sensitive files
+<FilesMatch "\.(env|log|md|sql|zip|example)$">
+    Require all denied
+</FilesMatch>
+
+# Deny access to hidden files (e.g. .git, .env)
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
+
+# Protect config and includes directories from direct access
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Block direct access to config directory
+    RewriteRule ^config/ - [F,L]
+
+    # Block direct access to includes directory
+    RewriteRule ^includes/ - [F,L]
+
+    # Block direct access to logs directory
+    RewriteRule ^logs/ - [F,L]
+</IfModule>

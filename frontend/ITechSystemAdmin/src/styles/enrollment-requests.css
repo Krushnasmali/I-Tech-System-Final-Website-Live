@@ -1,0 +1,107 @@
+/* Enrollment Requests Page Styles */
+
+.enrollment-requests-page {
+  animation: fadeIn 0.3s ease;
+}
+
+.requests-table {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.requests-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.requests-table thead {
+  background: #f8f9fa;
+  border-bottom: 2px solid #dfe6e9;
+}
+
+.requests-table th {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  color: #2d3436;
+}
+
+.requests-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #ecf0f1;
+  color: #636e72;
+}
+
+.requests-table tbody tr:hover {
+  background: #f8f9fa;
+}
+
+.student-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.student-name {
+  font-weight: 600;
+  color: #2d3436;
+}
+
+.student-email {
+  font-size: 0.85rem;
+  color: #95a5a6;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.35rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.badge-success {
+  background: #d4edda;
+  color: #155724;
+}
+
+.badge-warning {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.badge-danger {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.actions-cell {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.actions-cell .btn-sm {
+  padding: 0.4rem 0.75rem;
+  font-size: 0.8rem;
+}
+
+.no-actions {
+  color: #95a5a6;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .requests-table {
+    overflow-x: auto;
+  }
+
+  .actions-cell {
+    flex-direction: column;
+  }
+
+  .actions-cell .btn-sm {
+    width: 100%;
+  }
+}

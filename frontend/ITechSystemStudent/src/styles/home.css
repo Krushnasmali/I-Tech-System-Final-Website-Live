@@ -1,0 +1,211 @@
+.hiring-partners {
+  padding: 5rem 0;
+}
+
+.hiring-partners-shell {
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 80rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.hiring-partners-card {
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background: rgba(255, 255, 255, 0.75);
+  box-shadow: 0 20px 60px rgba(16, 34, 53, 0.08);
+  backdrop-filter: blur(20px);
+  border-radius: 2rem;
+  padding: 2rem 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .hiring-partners-shell {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+
+  .hiring-partners-card {
+    padding: 2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hiring-partners-card {
+    padding: 2.5rem 2.5rem 2.75rem;
+  }
+}
+
+.logos-scroll-container {
+  position: relative;
+  margin-top: 2rem;
+  overflow: hidden;
+  border-radius: 1.6rem;
+  border: 1px solid rgba(31, 111, 169, 0.08);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.88), rgba(248, 244, 238, 0.92));
+}
+
+.logos-scroll-container::before,
+.logos-scroll-container::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 5rem;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.logos-scroll-container::before {
+  left: 0;
+  background: linear-gradient(to right, rgba(244, 239, 231, 1), rgba(244, 239, 231, 0));
+}
+
+.logos-scroll-container::after {
+  right: 0;
+  background: linear-gradient(to left, rgba(244, 239, 231, 1), rgba(244, 239, 231, 0));
+}
+
+.logos-scroll-track {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  width: max-content;
+  padding: 1.2rem 0;
+  animation: marquee 24s linear infinite;
+  animation-play-state: var(--scroll-pause, running);
+}
+
+.logo-item {
+  display: grid;
+  place-items: center;
+  width: 12rem;
+  height: 6rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 1rem;
+  border: none;
+  background: transparent;
+  box-shadow: none;
+  transition: transform 180ms ease;
+}
+
+.logo-item:hover {
+  transform: translateY(-3px) scale(1.03);
+}
+
+.logo-item img {
+  max-height: 4.8rem;
+  max-width: 10.5rem;
+  object-fit: contain;
+  filter: none;
+}
+
+.logo-placeholder {
+  text-align: center;
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: #4f6275;
+}
+
+.section-card-grid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.section-card-grid,
+.section-card-grid:hover {
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+.feature-card {
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background: rgba(255, 255, 255, 0.78);
+  box-shadow: 0 20px 60px rgba(16, 34, 53, 0.08);
+  backdrop-filter: blur(20px);
+  border-radius: 1.7rem;
+  padding: 1.5rem;
+  transition: transform 200ms ease, box-shadow 200ms ease, border-color 200ms ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(31, 111, 169, 0.2);
+  box-shadow: 0 24px 48px rgba(16, 34, 53, 0.14);
+}
+
+.feature-card h4 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #102235;
+}
+
+.feature-card p {
+  margin-top: 0.75rem;
+  line-height: 1.75rem;
+  color: #475569;
+}
+
+.feature-icon {
+  margin-bottom: 1.25rem;
+  display: inline-flex;
+  height: 3.5rem;
+  width: 3.5rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 1rem;
+  background: rgba(31, 111, 169, 0.1);
+  color: #1f6fa9;
+}
+
+.gallery-shell,
+.life-shell {
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 80rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.cta-strip {
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background: rgba(255, 255, 255, 0.78);
+  box-shadow: 0 20px 60px rgba(16, 34, 53, 0.08);
+  backdrop-filter: blur(20px);
+  border-radius: 2rem;
+  padding: 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .feature-card,
+  .cta-strip {
+    padding: 1.75rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .gallery-shell,
+  .life-shell {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+
+  .cta-strip {
+    padding: 2rem 2.5rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .section-card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .section-card-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+

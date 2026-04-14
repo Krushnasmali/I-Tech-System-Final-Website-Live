@@ -1,0 +1,222 @@
+/* Banners Page Styles */
+
+.banners-page {
+  animation: fadeIn 0.3s ease;
+}
+
+.banners-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.banners-header h1 {
+  margin: 0;
+  color: #2d3436;
+  flex: 1;
+  min-width: 200px;
+}
+
+/* Banners Gallery */
+.banners-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.banner-item {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+  cursor: default;
+}
+
+.banner-item:hover {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+  transform: translateY(-4px);
+}
+
+.banner-image {
+  width: 100%;
+  height: 200px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1rem;
+  overflow: hidden;
+}
+
+.banner-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.banner-info {
+  padding: 1.5rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.banner-info h3 {
+  margin: 0 0 0.75rem 0;
+  color: #2d3436;
+  font-size: 1.1rem;
+  line-height: 1.4;
+}
+
+.banner-date {
+  font-size: 0.85rem;
+  color: #7f8c8d;
+  margin: 0.5rem 0 0 0;
+}
+
+.banner-actions {
+  display: flex;
+  gap: 0.75rem;
+  padding: 1rem 1.5rem 1.5rem 1.5rem;
+  border-top: 1px solid #e9ecef;
+}
+
+.banner-actions .btn {
+  flex: 1;
+  justify-content: center;
+  font-size: 0.9rem;
+}
+
+/* Banner Form */
+.banner-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.banner-form .form-group {
+  margin-bottom: 0;
+}
+
+.banner-form .form-hint {
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.image-preview {
+  margin-top: 1rem;
+  border-radius: 6px;
+  overflow: hidden;
+  max-width: 100%;
+}
+
+.image-preview img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .banners-gallery {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .banners-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .banners-header h1 {
+    margin: 0;
+  }
+
+  .banners-header .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .banners-gallery {
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1.25rem;
+  }
+
+  .banner-image {
+    height: 150px;
+  }
+
+  .banner-info {
+    padding: 1rem;
+  }
+
+  .banner-info h3 {
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .banner-actions {
+    padding: 0.75rem 1rem 1rem 1rem;
+  }
+
+  .banner-actions .btn {
+    padding: 0.5rem 0.75rem;
+    font-size: 0.85rem;
+  }
+
+  .modal-actions {
+    flex-direction: column;
+  }
+
+  .modal-actions .btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .banners-page h1 {
+    font-size: 1.5rem;
+  }
+
+  .banners-gallery {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .banner-image {
+    height: 120px;
+  }
+
+  .banner-info {
+    padding: 0.75rem;
+  }
+
+  .banner-info h3 {
+    font-size: 0.95rem;
+  }
+
+  .banner-date {
+    font-size: 0.8rem;
+  }
+
+  .banner-actions {
+    gap: 0.5rem;
+    padding: 0.5rem 0.75rem 0.75rem 0.75rem;
+  }
+
+  .banner-actions .btn {
+    padding: 0.5rem 0.5rem;
+    font-size: 0.8rem;
+  }
+}

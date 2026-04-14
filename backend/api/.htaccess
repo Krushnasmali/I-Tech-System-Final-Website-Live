@@ -1,0 +1,30 @@
+# ----------------------------------------------------------------------
+# Central Router Configuration
+# /api/.htaccess
+# ----------------------------------------------------------------------
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    
+    # 1. Do not rewrite if the file or directory actually exists
+    # This ensures:
+    #   A) /api/student/courses.php still works directly via direct URL
+    #   B) /api/uploads/ still serves files normally
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    
+    # 2. Route all other requests to index.php
+    # Example: /backend/api/student/courses -> internally calls /backend/api/index.php?route=student/courses
+    # QSA: Keeps existing query parameters (like ?id=1)
+    # L: This is the last rule
+    RewriteRule ^(.*)$ index.php?route=$1 [QSA,L]
+</IfModule>
+
+# Security: Prevent directory listing
+Options -Indexes
+
+# Security: Prevent viewing of these directories directly if someone hits /api/
+<FilesMatch "index\.php">
+    Order allow,deny
+    Allow from all
+</FilesMatch>

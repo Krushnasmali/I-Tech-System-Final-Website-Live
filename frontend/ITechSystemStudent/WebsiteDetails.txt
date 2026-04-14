@@ -1,0 +1,469 @@
+
+
+📄 ABOUT I-TECH SYSTEM
+
+I-Tech System is leading I.T. Training & Services providing company in Nashik. The company is established in 2007 and is among the best I.T. training institutes in INDIA. The company is registered under Micro, Small and Medium Enterprises, MSME, under Government of India and ISO 9001:2015 certified company by United Global Accreditation Council (UGAC), USA. Expertise from the I-Tech System have given corporate training in many industries including Government and Semi-Government companies. Many of the students of I-Tech System are working with top companies including MNCs as well as startups.
+
+I.T. courses at I-Tech System are conducted by experienced working professionals with real-time, hands on training to help every step of the way. I-Tech System offers a unique approach to training by combining step by step assignment ensuring that students receive the most comprehensive and effective training. All courses are certified by I-Tech System.
+
+📊 DATA SCIENCE
+
+Excel
+SQL
+Power BI
+Python
+Tableau
+R
+Matplotlib
+AI
+Machine Learning
+ChatGPT
+
+📈 DATA ANALYTICS
+Data Analysis and Visualization
+
+Learn techniques using Excel, Power BI, and Tableau, enabling to transform raw data into actionable insights. Create interactive dashboards, reports, and visualizations to communicate data-driven findings. MySQL for data manipulation, analysis, and statistical modeling.
+
+Data Analysis Programming
+
+Enhance programming skills using Python & useful libraries. Learn to handle databases, perform advanced analytics, and build predictive models. Explore generative AI in data analytics like synthetic data generation. Learn prompt engineering to practical experience with AI tools.
+
+🤖 ARTIFICIAL INTELLIGENCE & MACHINE LEARNING FOR DATA SCIENCE
+
+Learn to develop, evaluate, and deploy both machine learning and AI models using Python and R. The course covers essential tools such as Scikit-learn, TensorFlow, PyTorch, Keras, and XGBoost, focusing on both traditional machine learning techniques and advanced AI models. Data manipulation with Pandas, visualization with Matplotlib, Seaborn and big data processing with Apache Spark. Practical projects gain proficiency in integrating these tools for effective data analysis, predictive modeling, and solving complex data science problems with fundamental skills and AI tools like ChatGPT.
+
+☁️ CLOUD COMPUTING
+
+This Cloud Computing course provides a thorough understanding of cloud services, architecture, deployment models, and essential cloud platforms.
+
+Networking
+
+Cloud networking fundamentals like virtual networks, cloud architecture, networking protocols, security and practical skills like IP addressing, routing.
+
+Linux
+
+Foundational concepts, essential commands of the Linux OS. Key topics include installation, configuration, basic file & directory management, user and group management, file permissions, and simple scripting.
+
+AWS Solutions Architect
+
+Design and deploy scalable, secure, and highly available systems using key AWS services like EC2, S3, RDS, and VPC. Involve hands-on projects and covers IAM, monitoring. Get ready for the AWS certified Solutions Architect.
+
+DevOps practices and tools, knowledge into automation with Ansible.
+
+☁️ SALESFORCE
+
+Introduction to Salesforce
+Data Modeling
+Customization
+Relationships
+Validations and Formula
+Automation Processes
+Users and Profiles
+Security Model
+Reports and Dashboards
+Data Loader
+
+🏢 SAP
+
+S4HANA FICO – Finance and Controlling
+S4HANA MM – Material Management
+S4HANA PP – Production Planning
+S4HANA SD – Sales and Distribution
+S4HANA HR/HCM – Human Capital Mgt.
+S4HANA ABAP – Adv Business App Prog.
+SAP SCM – Supply Chain Management
+SAP ARIBA
+SAP PM – Plant Maint.
+S4HANA BASIS – Business App Software Integrated Solution
+S4HANA WM – Warehouse Mgt System
+
+💻 FULL STACK DEVELOPMENT
+
+Full Stack Development course covers front-end with React framework and any one back-end technologies with databases. You will learn to build complete web applications from scratch, handling both client-side and server-side development. The course emphasizes practical projects and real-world applications to ensure job-ready skills.
+
+🧠 PROGRAMMING LANGUAGES
+
+This course provides foundational knowledge and hands-on experience with programming languages such as Python, C, C++ and Core Java. Learn to write efficient code, solve complex problem.
+
+🎨 FRONT END DEVELOPMENT
+
+The course equips students with essential skills in HTML 5, CSS 3, Bootstrap and JavaScript to create responsive and dynamic websites and applications. Use of Generative AI in Web Development. Deployment of website on cloud with version control. Get real time experience for Web Development projects.
+
+⚙️ BACK END DEVELOPMENT
+Core .NET Development
+
+C#, .NET Core
+ASP .NET
+SQL
+MVC Architecture
+Project
+
+Java Development
+
+Core Java
+Advance Java
+SQL
+Spring Hibernate
+Project
+
+PHP Web Development
+
+PHP
+Advance PHP
+MySQL
+CodeIgniter
+Project
+
+Python Web Development
+
+Python Basic
+Advance Python
+MySQL
+Django Framework
+Project
+
+MEAN Stack Development
+
+MongoDB
+Express JS
+Angular
+Node JS
+Project
+
+MERN Stack Development
+
+MongoDB
+Express JS
+REACT
+Node JS
+Project
+
+📱 Mobile App Development
+
+Android Studio, Development Kit
+UI Design, Views Types, Styles and Themes
+Assets and Resources, Intent, Broadcast Receiver
+SQLite, Storing and Sharing Data
+Multimedia, Web Services, JSON Parsing
+Mobile App Development Project
+
+🧪 SOFTWARE TESTING
+Manual Testing
+
+Testing Concept, Testing Level, Test Designing, Planning & Management, Testing Models, Testing Principles, Testing Tools, Database Testing
+
+Automation Testing
+
+Programming Basics, Core Java, Selenium WebDriver, Test Ng, Cucumber, Extent Report, Maven, Jmeter, Projects
+
+🎨 UI / UX / GRAPHIC DESIGN
+
+Adobe Photoshop, Photo Editing
+Figma for UI / XD
+Adobe Illustrator, Logo and Graphic
+Web Layout Design
+Mobile Application UI Design
+Generative AI Tools
+
+📢 DIGITAL MARKETING
+
+Website & Blog
+Graphic Design Tools
+Google Marketing Tools
+Social Media Marketing
+Search Engine Optimization
+AI Automation Tools
+
+⭐ FEATURES
+
+Online & Offline Training
+Individual Attention
+Learn from Industry Expert
+Extra curricular activities
+Job Assistance
+Live Projects
+Internship
+Generative AI
+
+🏢 OUR STUDENTS ARE WORKING WITH
+
+Infosys
+TCS
+Wipro
+Vodafone
+Capgemini
+Cognizant
+Accenture
+Bajaj Finserv
+Winjit
+Tech Mahindra
+Crave Infotech
+Datamatics
+Netwin
+ESDS
+MilesWeb
+UKVALLEY Technologies
+MPCUS
+E Luminous Technologies
+Legrand
+JobsCruze
+2PiR Consulting
+Quick Heal
+4 FOX Business Solutions
+Protech Project Consultants
+
+📞 CONTACT DETAILS
+
+Office: 09, Sumangal Luxuria, 3rd Floor,
+Next to Westside, Yeolekar Mala, College Road,
+Nashik - 422005
+
+Mob: 9422248005, 9834975865
+
+Web: www.itechnasik.com
+
+Email: info@itechnasik.com
+
+📄 DOCUMENTS REQUIRE FOR ADMISSION
+PP size photo
+Aadhar card xerox
+Registration Fee
+
+
+
+-----------------------------------------------------------------------------------------------------------
+Add this course in course page. and diplsay the data about courses after click on view details button of every course cards
+
+
+💻 1. FULL STACK DEVELOPMENT
+📌 Description
+
+Complete web application development (frontend + backend + database)
+
+📚 Syllabus
+🔹 Programming Basics
+C / C++ basics
+Python / Java fundamentals
+OOP concepts
+🔹 Frontend
+HTML5 (structure, forms, semantic tags)
+CSS3 (flexbox, grid, responsive design)
+Bootstrap
+JavaScript (DOM, events, ES6)
+React JS (components, hooks, routing)
+🔹 Backend (choose one)
+
+Java: Spring Boot, REST API
+Python: Django / Flask
+PHP: Core PHP, CodeIgniter
+
+🔹 Database
+MySQL / MongoDB
+CRUD operations
+Joins, indexing
+🔹 Tools
+Git & GitHub
+Deployment (Netlify / AWS basics)
+🔹 Projects
+Portfolio website
+E-commerce app
+Admin dashboard
+📊 2. DATA SCIENCE & ANALYTICS
+📌 Description
+
+Data analysis, visualization, and predictive modeling
+
+📚 Syllabus
+🔹 Data Analysis
+Excel (formulas, pivot tables)
+SQL (queries, joins)
+🔹 Programming
+Python basics
+NumPy, Pandas
+🔹 Data Visualization
+Matplotlib
+Seaborn
+Power BI / Tableau
+🔹 Machine Learning
+Supervised learning
+Unsupervised learning
+Model evaluation
+🔹 AI & Advanced
+TensorFlow / PyTorch basics
+Generative AI
+Prompt Engineering
+🔹 Projects
+Sales analysis dashboard
+Prediction model
+🤖 3. ARTIFICIAL INTELLIGENCE & MACHINE LEARNING
+📌 Description
+
+Build intelligent systems and predictive models
+
+📚 Syllabus
+🔹 Foundations
+Statistics & Probability
+Linear Algebra basics
+🔹 Programming
+Python for ML
+🔹 ML Algorithms
+Regression
+Classification
+Clustering
+🔹 Libraries
+Scikit-learn
+TensorFlow
+Keras
+PyTorch
+🔹 Data Handling
+Pandas
+Data cleaning
+🔹 Big Data
+Apache Spark basics
+🔹 Projects
+Recommendation system
+Chatbot
+☁️ 4. CLOUD COMPUTING
+📌 Description
+
+Learn cloud infrastructure, deployment & DevOps
+
+📚 Syllabus
+🔹 Basics
+Cloud concepts (IaaS, PaaS, SaaS)
+Deployment models
+🔹 Networking
+IP addressing
+Routing
+Virtual networks
+🔹 Linux
+Commands
+File system
+Permissions
+🔹 AWS
+EC2
+S3
+RDS
+VPC
+IAM
+🔹 DevOps
+CI/CD basics
+Ansible
+Monitoring
+🔹 Projects
+Deploy web app on AWS
+🏢 5. SAP COURSES
+📌 Description
+
+Enterprise resource planning tools
+
+📚 Syllabus
+🔹 Core Concepts
+ERP basics
+Business processes
+🔹 Modules (choose one)
+FICO (Finance)
+MM (Material Management)
+SD (Sales)
+HR/HCM
+ABAP (Programming)
+🔹 Skills
+Configuration
+Reporting
+Real-time case studies
+☁️ 6. SALESFORCE
+📌 Description
+
+CRM platform for business automation
+
+📚 Syllabus
+Salesforce basics
+Data modeling
+Objects & relationships
+Validation rules
+Automation (flows)
+Security & roles
+Reports & dashboards
+Data Loader
+📱 7. Mobile App Development
+📌 Description
+
+Build mobile apps using Android
+
+📚 Syllabus
+🔹 Basics
+Java / Kotlin basics
+Android Studio
+🔹 UI
+Layouts
+Views
+Material Design
+🔹 Storage
+SQLite
+Shared Preferences
+🔹 APIs
+REST API
+JSON
+🔹 Advanced
+Notifications
+Firebase basics
+🔹 Projects
+Notes app
+E-commerce app
+🧪 8. SOFTWARE TESTING
+📌 Description
+
+Ensure software quality using manual & automation testing
+
+📚 Syllabus
+🔹 Manual Testing
+SDLC & STLC
+Test cases
+Bug tracking
+Testing types
+🔹 Automation Testing
+Java basics
+Selenium WebDriver
+TestNG
+Cucumber
+JMeter
+🔹 Projects
+Automation testing framework
+🎨 9. UI/UX & GRAPHIC DESIGN
+📌 Description
+
+Design user-friendly interfaces
+
+📚 Syllabus
+Design principles
+Figma / Adobe XD
+Photoshop
+Illustrator
+Wireframing
+Prototyping
+Mobile UI design
+📢 10. DIGITAL MARKETING
+📌 Description
+
+Promote business online
+
+📚 Syllabus
+SEO (on-page, off-page)
+Social media marketing
+Google Ads
+Content marketing
+Blogging
+Analytics
+AI tools
+🌐 11. WEB DESIGN & DEVELOPMENT
+📌 Syllabus
+HTML, CSS
+JavaScript
+Responsive design
+Hosting & deployment
+🎯 12. UI/UX DESIGNING
+📌 Syllabus
+User research
+Wireframes
+Prototypes
+Usability testing
